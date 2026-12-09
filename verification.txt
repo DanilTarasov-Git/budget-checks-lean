@@ -1,0 +1,20 @@
+9,960,001 prices, 41 distinct allocations, 22 baseline winners. Lean inputs match.
+Two PLN 50 increases individually preserve all winners. Together they replace 1921 with 2068 and 2075.
+All 231 pairs of baseline winners give the same allocation at joint increases of PLN 50 each.
+Exact replay matched on 1344 small instances and a degenerate case.
+All 17 aggregate pattern counts and all 41 losses agree with direct ballot replay.
+Joint loss 26. Baseline coverage 8733/10105.
+Price 94620000 grosz, lost 38, gained 66.
+Price 98000000 grosz, lost 67, gained 48.
+Price 99600000 grosz, lost 0, gained 0.
+Price 104580000 grosz, lost 32, gained 32.
+121 one-price bands. Winners change in 22. Positive maximum loss in 22. Median maximum 0. Endpoint misses [128, 651, 915, 1497].
+All eight tie orders give the same lighting sweep.
+Lean (version 4.8.0, aarch64-apple-darwin, commit df668f00e6c0, Release)
+'Budget.interaction' does not depend on any axioms
+'Budget.upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Budget.attained' does not depend on any axioms
+'Budget.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.district' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.baseline' does not depend on any axioms
+'Budget.missed_loss' does not depend on any axioms

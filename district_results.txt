@@ -1,0 +1,24 @@
+Exhaustive points checked 14175
+MILP cross-check enabled True
+Bielany eligible 108 ballots 8003 winners 26 covered 6889 max loss 41
+limit 0 forced 21 residual edges 0 minimum 21 achieved worst 0 cost-first worst 26 one optimum [357, 383, 576, 606, 683, 731, 778, 802, 814, 863, 971, 978, 1013, 1092, 1283, 1528, 1551, 1837, 1902, 2063, 2129]
+limit 25 forced 7 residual edges 37 minimum 13 achieved worst 17 cost-first worst 34 one optimum [576, 606, 683, 778, 802, 863, 971, 978, 1013, 1283, 1528, 1902, 2063]
+limit 50 forced 0 residual edges 0 minimum 0 achieved worst 41 cost-first worst 41 one optimum []
+Mokotów eligible 118 ballots 12021 winners 24 covered 9298 max loss 292
+limit 0 forced 22 residual edges 2 minimum 23 achieved worst 0 cost-first worst 135 one optimum [95, 218, 298, 317, 340, 349, 420, 556, 729, 789, 960, 1040, 1198, 1324, 1474, 1490, 1498, 1503, 1678, 2067, 2156, 2163, 2164]
+limit 25 forced 21 residual edges 0 minimum 21 achieved worst 25 cost-first worst 135 one optimum [95, 218, 298, 317, 349, 420, 556, 729, 789, 960, 1040, 1198, 1324, 1474, 1490, 1498, 1503, 1678, 2067, 2156, 2163]
+limit 50 forced 21 residual edges 0 minimum 21 achieved worst 25 cost-first worst 135 one optimum [95, 218, 298, 317, 349, 420, 556, 729, 789, 960, 1040, 1198, 1324, 1474, 1490, 1498, 1503, 1678, 2067, 2156, 2163]
+Ochota eligible 51 ballots 5115 winners 25 covered 4918 max loss 13
+limit 0 forced 19 residual edges 9 minimum 21 achieved worst 0 cost-first worst 13 one optimum [172, 182, 394, 399, 426, 461, 468, 555, 939, 1030, 1051, 1072, 1120, 1280, 1330, 1353, 1369, 1386, 1585, 1909, 2066]
+limit 25 forced 0 residual edges 0 minimum 0 achieved worst 13 cost-first worst 13 one optimum []
+limit 50 forced 0 residual edges 0 minimum 0 achieved worst 13 cost-first worst 13 one optimum []
+All 17 aggregate pattern counts and all 49 losses agree with direct ballot replay.
+Ursynów eligible 121 ballots 10105 winners 22 covered 8733 max loss 70
+limit 0 forced 22 residual edges 0 minimum 22 achieved worst 0 cost-first worst 67 one optimum [128, 243, 244, 269, 276, 286, 651, 745, 843, 915, 1184, 1191, 1363, 1497, 1648, 1736, 1752, 1844, 1881, 1916, 1921, 1943]
+limit 25 forced 22 residual edges 0 minimum 22 achieved worst 0 cost-first worst 67 one optimum [128, 243, 244, 269, 276, 286, 651, 745, 843, 915, 1184, 1191, 1363, 1497, 1648, 1736, 1752, 1844, 1881, 1916, 1921, 1943]
+limit 50 forced 5 residual edges 24 minimum 9 achieved worst 26 cost-first worst 67 one optimum [128, 243, 244, 276, 651, 915, 1497, 1736, 1881]
+Wola eligible 97 ballots 6848 winners 37 covered 6432 max loss 108
+limit 0 forced 38 residual edges 0 minimum 38 achieved worst 0 cost-first worst 4 one optimum [84, 100, 110, 174, 191, 252, 307, 384, 385, 527, 530, 537, 610, 666, 672, 690, 696, 781, 784, 817, 821, 847, 871, 1039, 1132, 1322, 1579, 1583, 1589, 1610, 1659, 1784, 1848, 1957, 1961, 1973, 2157, 2158]
+Lower bound from disjoint harmful supports [610, 847, 1039, 1583, 1589, 1659] [(2157, 781), (1973, 1784), (1132, 1610), (1961, 384), (2158, 252)]
+limit 25 forced 6 residual edges 78 minimum 11 achieved worst 4 cost-first worst 108 one optimum [252, 384, 610, 781, 847, 1039, 1132, 1583, 1589, 1659, 1784]
+limit 50 forced 6 residual edges 78 minimum 11 achieved worst 4 cost-first worst 108 one optimum [252, 384, 610, 781, 847, 1039, 1132, 1583, 1589, 1659, 1784]

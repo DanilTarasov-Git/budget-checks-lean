@@ -1,0 +1,5 @@
+.DS_Store
+*.olean
+*.ilean
+__pycache__/
+new_witnesses.csv

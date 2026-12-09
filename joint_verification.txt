@@ -1,0 +1,4 @@
+'Budget.joint_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.fixed_lighting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.sharp' does not depend on any axioms
+'Budget.review_iff' depends on axioms: [Classical.choice, propext, Quot.sound]
